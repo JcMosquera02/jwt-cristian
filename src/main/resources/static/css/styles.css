@@ -1,0 +1,170 @@
+/* Estilos globales */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin-top: 30px;
+}
+
+/* Estilos para tarjetas */
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    color: #343a40;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Estilos para botones */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    transition: background-color 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+    transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+/* Estilos para tablas */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+/* Estilos para badges (roles) */
+.badge {
+    font-size: 0.85em;
+    padding: 5px 8px;
+}
+
+.badge-bg-ADMIN {
+    background-color: #dc3545;
+}
+
+.badge-bg-ASESOR {
+    background-color: #0d6efd;
+}
+
+.badge-bg-USUARIO {
+    background-color: #6c757d;
+}
+
+/* Estilos para la sección de login */
+#login-section {
+    margin-top: 50px;
+}
+
+#login-section .card {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Estilos para mensajes de error */
+.alert {
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.d-none {
+    display: none !important;
+}
+
+/* Estilos para inputs */
+.form-control {
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Estilos para el header de la tabla */
+.table thead th {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+}
+
+/* Estilos para las filas de la tabla */
+.table tbody tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+.table tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Estilos para los botones de acciones */
+.table button {
+    margin: 0 3px;
+    padding: 5px 10px;
+    font-size: 0.85em;
+    border-radius: 5px;
+}
+
+.table .btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+}
+
+.table .btn-info:hover {
+    background-color: #138496;
+    border-color: #117a8b;
+    color: white;
+}
+
+.table .btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.table .btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+    color: white;
+}
